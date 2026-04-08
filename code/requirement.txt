@@ -1,0 +1,4 @@
+allennlp                 2.10.1
+allennlp-models          2.10.1
+pandas                   2.0.1
+checklist                0.0.11

@@ -1,0 +1,7 @@
+Sentence	Verb	Gold	nr_tokens	Pred_Bert	1HE_Mistakes_Bert	Mistakes_Bert	Pred_BiLSTM	1HE_Mistakes_BiLSTM	Mistakes_BiLSTM
+He books a hotel.	books	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	5	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0]	0	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0]	0
+I read many books.	read	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	5	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0]	0	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0]	0
+The boy has many questions.	has	['B-ARG0', 'I-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	6	['B-ARG0', 'I-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0, 0]	0	['B-ARG0', 'I-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0, 0]	0
+The boy questions everything.	questions	['B-ARG0', 'I-ARG0', 'B-V', 'B-ARG1', 'O']	5	['B-ARG0', 'I-ARG0', 'B-V', 'B-ARG1', 'O']	[0, 0, 0, 0, 0]	0	['B-ARG0', 'I-ARG0', 'B-V', 'B-ARG1', 'O']	[0, 0, 0, 0, 0]	0
+I access the documents.	access	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	5	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0]	0	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0]	0
+I have access to the documents.	have	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'I-ARG1', 'I-ARG1', 'O']	7	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'I-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0, 0, 0]	0	['B-ARG0', 'B-V', 'B-ARG1', 'I-ARG1', 'I-ARG1', 'I-ARG1', 'O']	[0, 0, 0, 0, 0, 0, 0]	0
